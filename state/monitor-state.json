@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "latest": {
-    "captured_at": "2026-12-18T22:44:12.307203+00:00",
+    "captured_at": "2026-12-19T06:08:29.850123+00:00",
     "assets": {
       "BTC": {
         "identity": "Bitcoin",
         "identity_ok": true,
-        "binance_spot_usd": 45914.85,
+        "binance_spot_usd": 47095.16,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 921456556020.0,
+        "coingecko_market_cap_usd": 946520992633.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -30,7 +30,7 @@
         "raw": {
           "binance": {
             "symbol": "BTCUSDT",
-            "price": "45914.85000000"
+            "price": "47095.16000000"
           },
           "coinglass": {},
           "coingecko": {
@@ -38,39 +38,39 @@
             "symbol": "btc",
             "name": "Bitcoin",
             "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-            "current_price": 45784,
-            "market_cap": 921456556020,
+            "current_price": 47034,
+            "market_cap": 946520992633,
             "market_cap_rank": 1,
-            "fully_diluted_valuation": 921456556020,
-            "total_volume": 27616176559,
-            "high_24h": 46104,
+            "fully_diluted_valuation": 946520992633,
+            "total_volume": 29164972230,
+            "high_24h": 47179,
             "low_24h": 43849,
-            "price_change_24h": 40.78,
-            "price_change_percentage_24h": 0.08916,
-            "market_cap_change_24h": 894795362,
-            "market_cap_change_percentage_24h": 0.0972,
+            "price_change_24h": 2228.36,
+            "price_change_percentage_24h": 4.97344,
+            "market_cap_change_24h": 44844339666,
+            "market_cap_change_percentage_24h": 4.97344,
             "circulating_supply": 20124390.625,
             "total_supply": 20124390.625,
             "max_supply": 21000000.0,
             "ath": 126080,
-            "ath_change_percentage": -63.68622,
+            "ath_change_percentage": -62.69546,
             "ath_date": "2025-10-06T10:57:42.000Z",
             "atl": 67.81,
-            "atl_change_percentage": 67419.60457,
+            "atl_change_percentage": 69261.7708,
             "atl_date": "2013-07-05T16:00:00.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       },
       "BNB": {
         "identity": "BNB",
         "identity_ok": true,
-        "binance_spot_usd": 444.7,
+        "binance_spot_usd": 453.2,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 58324481992.0,
+        "coingecko_market_cap_usd": 59533208708.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -90,7 +90,7 @@
         "raw": {
           "binance": {
             "symbol": "BNBUSDT",
-            "price": "444.70000000"
+            "price": "453.20000000"
           },
           "coinglass": {},
           "coingecko": {
@@ -98,39 +98,39 @@
             "symbol": "bnb",
             "name": "BNB",
             "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-            "current_price": 443.45,
-            "market_cap": 58324481992,
+            "current_price": 452.7,
+            "market_cap": 59533208708,
             "market_cap_rank": 5,
-            "fully_diluted_valuation": 58324481992,
-            "total_volume": 429582964,
-            "high_24h": 446.8,
+            "fully_diluted_valuation": 59533208708,
+            "total_volume": 484706104,
+            "high_24h": 454.0,
             "low_24h": 428.21,
-            "price_change_24h": 0.165801,
-            "price_change_percentage_24h": 0.0374,
-            "market_cap_change_24h": 28679431,
-            "market_cap_change_percentage_24h": 0.0492,
-            "circulating_supply": 131508269.91,
-            "total_supply": 131508269.91,
+            "price_change_24h": 20.44,
+            "price_change_percentage_24h": 4.72775,
+            "market_cap_change_24h": 2687496148,
+            "market_cap_change_percentage_24h": 4.7277,
+            "circulating_supply": 131508252.09,
+            "total_supply": 131508252.09,
             "max_supply": 200000000.0,
             "ath": 1369.99,
-            "ath_change_percentage": -67.63106,
+            "ath_change_percentage": -66.95632,
             "ath_date": "2025-10-13T00:41:24.000Z",
             "atl": 0.0398177,
-            "atl_change_percentage": 1113605.33907,
+            "atl_change_percentage": 1136820.62654,
             "atl_date": "2017-10-18T16:00:00.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       },
       "BONK": {
         "identity": "Bonk",
         "identity_ok": true,
-        "binance_spot_usd": 1.97e-06,
+        "binance_spot_usd": 2.04e-06,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 172099606.0,
+        "coingecko_market_cap_usd": 179027481.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -150,7 +150,7 @@
         "raw": {
           "binance": {
             "symbol": "BONKUSDT",
-            "price": "0.00000197"
+            "price": "0.00000204"
           },
           "coinglass": {},
           "coingecko": {
@@ -158,39 +158,39 @@
             "symbol": "bonk",
             "name": "Bonk",
             "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
-            "current_price": 1.95e-06,
-            "market_cap": 172099606,
-            "market_cap_rank": 157,
-            "fully_diluted_valuation": 172099606,
-            "total_volume": 20417105,
-            "high_24h": 1.98e-06,
+            "current_price": 2.03e-06,
+            "market_cap": 179027481,
+            "market_cap_rank": 156,
+            "fully_diluted_valuation": 179027481,
+            "total_volume": 22794718,
+            "high_24h": 2.03e-06,
             "low_24h": 1.89e-06,
-            "price_change_24h": 1.1453e-08,
-            "price_change_percentage_24h": 0.58943,
-            "market_cap_change_24h": 1126937,
-            "market_cap_change_percentage_24h": 0.65913,
-            "circulating_supply": 87994251052554.81,
-            "total_supply": 87994251057705.73,
+            "price_change_24h": 1.2206e-07,
+            "price_change_percentage_24h": 6.38228,
+            "market_cap_change_24h": 10740544,
+            "market_cap_change_percentage_24h": 6.38228,
+            "circulating_supply": 87994251028187.92,
+            "total_supply": 87994251028190.88,
             "max_supply": 87995282867000.55,
             "ath": 5.825e-05,
-            "ath_change_percentage": -96.64473,
+            "ath_change_percentage": -96.50724,
             "ath_date": "2024-11-19T20:01:06.000Z",
             "atl": 8.6142e-08,
-            "atl_change_percentage": 2168.85982,
+            "atl_change_percentage": 2261.82845,
             "atl_date": "2022-12-29T14:48:46.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       },
       "ZEC": {
         "identity": "Zcash",
         "identity_ok": true,
-        "binance_spot_usd": 678.2,
+        "binance_spot_usd": 685.8,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 11565087066.0,
+        "coingecko_market_cap_usd": 11710085941.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -210,7 +210,7 @@
         "raw": {
           "binance": {
             "symbol": "ZECUSDT",
-            "price": "678.20000000"
+            "price": "685.80000000"
           },
           "coinglass": {},
           "coingecko": {
@@ -218,39 +218,39 @@
             "symbol": "zec",
             "name": "Zcash",
             "image": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-            "current_price": 676.21,
-            "market_cap": 11565087066,
+            "current_price": 684.77,
+            "market_cap": 11710085941,
             "market_cap_rank": 11,
-            "fully_diluted_valuation": 11566625679,
-            "total_volume": 434604201,
-            "high_24h": 677.86,
+            "fully_diluted_valuation": 11712044236,
+            "total_volume": 424857370,
+            "high_24h": 693.31,
             "low_24h": 634.21,
-            "price_change_24h": 2.85,
-            "price_change_percentage_24h": 0.42325,
-            "market_cap_change_24h": 50079872,
-            "market_cap_change_percentage_24h": 0.43491,
+            "price_change_24h": 38.3,
+            "price_change_percentage_24h": 5.92396,
+            "market_cap_change_24h": 654904202,
+            "market_cap_change_percentage_24h": 5.92396,
             "circulating_supply": 17100746.61913058,
-            "total_supply": 17103021.69402352,
+            "total_supply": 17103606.40275242,
             "max_supply": 21000000.0,
             "ath": 3191.93,
-            "ath_change_percentage": -78.81492,
+            "ath_change_percentage": -78.54682,
             "ath_date": "2016-10-28T16:00:00.000Z",
             "atl": 16.08,
-            "atl_change_percentage": 4105.26883,
+            "atl_change_percentage": 4158.48741,
             "atl_date": "2024-07-04T20:22:29.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       },
       "SOL": {
         "identity": "Solana",
         "identity_ok": true,
-        "binance_spot_usd": 58.01,
+        "binance_spot_usd": 60.24,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 34469166946.0,
+        "coingecko_market_cap_usd": 35823765254.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -270,7 +270,7 @@
         "raw": {
           "binance": {
             "symbol": "SOLUSDT",
-            "price": "58.01000000"
+            "price": "60.24000000"
           },
           "coinglass": {},
           "coingecko": {
@@ -278,39 +278,39 @@
             "symbol": "sol",
             "name": "Solana",
             "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-            "current_price": 57.86,
-            "market_cap": 34469166946,
+            "current_price": 60.14,
+            "market_cap": 35823765254,
             "market_cap_rank": 7,
-            "fully_diluted_valuation": 37003117416,
-            "total_volume": 3016790025,
-            "high_24h": 58.33,
+            "fully_diluted_valuation": 38457295151,
+            "total_volume": 3479323905,
+            "high_24h": 60.29,
             "low_24h": 54.67,
-            "price_change_24h": 0.559274,
-            "price_change_percentage_24h": 0.97602,
-            "market_cap_change_24h": 337452904,
-            "market_cap_change_percentage_24h": 0.98868,
-            "circulating_supply": 595703394.2121962,
-            "total_supply": 639495659.2788067,
+            "price_change_24h": 4.52,
+            "price_change_percentage_24h": 8.12465,
+            "market_cap_change_24h": 2694692235,
+            "market_cap_change_percentage_24h": 8.13392,
+            "circulating_supply": 595703296.6508178,
+            "total_supply": 639495523.1207614,
             "max_supply": null,
             "ath": 293.31,
-            "ath_change_percentage": -80.27331,
+            "ath_change_percentage": -79.49726,
             "ath_date": "2025-01-19T03:15:27.000Z",
             "atl": 0.500801,
-            "atl_change_percentage": 11453.632,
+            "atl_change_percentage": 11908.15465,
             "atl_date": "2020-05-11T11:35:23.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       },
       "AI": {
         "identity": "Sleepless AI",
         "identity_ok": true,
-        "binance_spot_usd": 0.0099,
+        "binance_spot_usd": 0.0101,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 1270691.0,
+        "coingecko_market_cap_usd": 1314850.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -330,7 +330,7 @@
         "raw": {
           "binance": {
             "symbol": "AIUSDT",
-            "price": "0.00990000"
+            "price": "0.01010000"
           },
           "coinglass": {},
           "coingecko": {
@@ -338,39 +338,39 @@
             "symbol": "ai",
             "name": "Sleepless AI",
             "image": "https://coin-images.coingecko.com/coins/images/34011/large/z5d4nRDO_400x400.jpg?1704362731",
-            "current_price": 0.00977445,
-            "market_cap": 1270691,
-            "market_cap_rank": 2454,
-            "fully_diluted_valuation": 9774547,
-            "total_volume": 4162698,
-            "high_24h": 0.01014237,
+            "current_price": 0.01011423,
+            "market_cap": 1314850,
+            "market_cap_rank": 2457,
+            "fully_diluted_valuation": 10114227,
+            "total_volume": 4269595,
+            "high_24h": 0.01021972,
             "low_24h": 0.00947771,
-            "price_change_24h": -0.00040531520516794,
-            "price_change_percentage_24h": -3.98158,
-            "market_cap_change_24h": -52677.82901568734,
-            "market_cap_change_percentage_24h": -3.98059,
+            "price_change_24h": 0.00029008,
+            "price_change_percentage_24h": 2.95269,
+            "market_cap_change_24h": 37710,
+            "market_cap_change_percentage_24h": 2.95269,
             "circulating_supply": 130000000.0,
             "total_supply": 1000000000.0,
             "max_supply": null,
             "ath": 2.34,
-            "ath_change_percentage": -99.58308,
+            "ath_change_percentage": -99.56858,
             "ath_date": "2024-03-09T01:20:20.000Z",
             "atl": 0.00875229,
-            "atl_change_percentage": 11.67876,
+            "atl_change_percentage": 15.56096,
             "atl_date": "2026-12-05T17:19:50.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       },
       "ORDI": {
         "identity": "ORDI",
         "identity_ok": true,
-        "binance_spot_usd": 2.286,
+        "binance_spot_usd": 2.308,
         "coinglass_market_cap_usd": null,
         "coinglass_circulating_supply": null,
         "coinglass_aggregated_oi_usd": null,
-        "coingecko_market_cap_usd": 47868174.0,
+        "coingecko_market_cap_usd": 48521070.0,
         "coinalyze_oi_usd": null,
         "market_cap_gap_pct": null,
         "oi_gap_pct": null,
@@ -390,7 +390,7 @@
         "raw": {
           "binance": {
             "symbol": "ORDIUSDT",
-            "price": "2.28600000"
+            "price": "2.30800000"
           },
           "coinglass": {},
           "coingecko": {
@@ -398,28 +398,28 @@
             "symbol": "ordi",
             "name": "ORDI",
             "image": "https://coin-images.coingecko.com/coins/images/30162/large/ordi.png?1696529082",
-            "current_price": 2.28,
-            "market_cap": 47868174,
-            "market_cap_rank": 394,
-            "fully_diluted_valuation": 47868174,
-            "total_volume": 6984057,
-            "high_24h": 2.31,
+            "current_price": 2.31,
+            "market_cap": 48521070,
+            "market_cap_rank": 391,
+            "fully_diluted_valuation": 48521070,
+            "total_volume": 6761445,
+            "high_24h": 2.33,
             "low_24h": 2.17,
-            "price_change_24h": 0.04091068,
-            "price_change_percentage_24h": 1.82675,
-            "market_cap_change_24h": 838086,
-            "market_cap_change_percentage_24h": 1.78202,
+            "price_change_24h": 0.109753,
+            "price_change_percentage_24h": 4.98702,
+            "market_cap_change_24h": 2304813,
+            "market_cap_change_percentage_24h": 4.98702,
             "circulating_supply": 21000000.0,
             "total_supply": 21000000.0,
             "max_supply": null,
             "ath": 95.52,
-            "ath_change_percentage": -97.61267,
+            "ath_change_percentage": -97.58117,
             "ath_date": "2024-03-04T17:45:22.000Z",
             "atl": 1.92,
-            "atl_change_percentage": 18.74741,
+            "atl_change_percentage": 20.31418,
             "atl_date": "2026-12-16T15:42:20.000Z",
             "roi": null,
-            "last_updated": "2026-12-18T22:43:56.000Z"
+            "last_updated": "2026-12-19T06:07:51.000Z"
           }
         }
       }
@@ -432,5 +432,5 @@
   "last_complete": null,
   "previous_complete": null,
   "confirmed_anomalies": {},
-  "updated_at": "2026-12-18T22:44:12.307203+00:00"
+  "updated_at": "2026-12-19T06:08:29.850123+00:00"
 }
